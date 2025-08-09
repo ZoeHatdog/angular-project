@@ -1,59 +1,58 @@
-# AngularProject
+# Angular E-Commerce Project
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
+This project was created by Humprey Zoe E. Agustin inline with JS Developer Hands-ON Exam Requirement 
+
+---
 
 ## Development server
 
-To start a local development server, run:
+To start the application, you need to run BOTH (seperate Terminal) **backend** and **frontend**:
 
+### 1️⃣ Start Backend Server
 ```bash
+cd backend
+npm install
+node server.js
+```
+Backend will run at `http://localhost:3000/`.
+
+### 2️⃣ Start Frontend (Angular)
+Open a **new terminal**:
+```bash
+cd frontend
+npm install
 ng serve
 ```
+Once running, open your browser and navigate to `http://localhost:4200/`.  
+The application will automatically reload whenever you modify any of the source files.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
 ## Running unit tests
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+To execute test cd to front end and then run the code below
 
-```bash
+```
+cd frontend
 ng test
 ```
 
-## Running end-to-end tests
+---
+## FEATURES IMPLEMENTED
+Developed a custom backend system.
+Implemented functionality to add items to the cart.
+Enabled removal of items from the cart.
+Added support for applying coupons and modifying item quantities in the cart.
+Ensured cart data persists after page reload using Local Storage.
 
-For end-to-end (e2e) testing, run:
 
-```bash
-ng e2e
-```
+## Total Time Spent 
+Study and Practice Duration: 16 hours
+Total Time Spent on the Project: 10 hours
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+This was my first project using Angular. Throughout the process, I encountered several challenges and had to restart the project multiple times—specifically four—while experimenting with different approaches. This final version represents the best outcome from the methods I tried, and it allowed me to explore and understand more of Angular’s functionality.
 
-## Additional Resources
+I would like to be transparent in sharing that I sought assistance from AI for certain parts, particularly in working with services. Given the three-day timeframe, I found services to be the most complex aspect and spent a full day trying to resolve related issues. Overall, this has been a valuable learning experience, and I sincerely appreciate the opportunity.
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+

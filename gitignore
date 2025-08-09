@@ -1,0 +1,50 @@
+# ----------------------------
+# Node.js & Angular Git Ignore
+# ----------------------------
+
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+.angular/cache/
+.tmp/
+
+# Environment variables (sensitive info)
+.env
+*.env
+.env.*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Editor & IDE settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Firebase cache & configs (sensitive if it has keys)
+.firebase/
+firebase-debug.log

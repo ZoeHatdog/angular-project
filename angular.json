@@ -109,10 +109,8 @@
             "tsConfig": "tsconfig.spec.json",
             "inlineStyleLanguage": "scss",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+                "src/app/assets",
+                "src/assets"
             ],
             "styles": [
               "src/styles.scss"
